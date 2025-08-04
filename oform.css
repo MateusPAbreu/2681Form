@@ -1,0 +1,43 @@
+#cOrder{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#inputInfo{
+    display: flex;
+    flex-direction: column;
+}
+
+#inputInfo input{
+    margin-bottom: 15px;
+}
+/*  #selectList:focus, #contact:focus,  */
+input:focus:valid, #submit:hover, #reset:hover{
+    background-color: rgb(179, 255, 179);
+} 
+
+input#phone:focus:invalid{
+    background-color: rgb(255,0,0);
+} 
+
+input#poscode:focus:invalid{
+    background-color: rgb(255,0,0);
+} 
+/* Background command was not working so I could not make use of images on the invalid data */
+
+#selectInfo{
+    margin: 5px 0px 15px 0px;
+}
+
+#additionalInfo{
+    margin: 15px 0px 15px 0px;
+    display: flex;
+    align-items: start;
+}
+
+#additionalInfo textarea{
+    width: 350px;
+    height: 100px;
+}

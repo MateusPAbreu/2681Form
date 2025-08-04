@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact me</title>
+    <link href="style.css" rel="stylesheet">
+    <link href="oform.css" rel="stylesheet">
+
+</head>
+
+<body id="first_body">
+    <form id="cOrder" method="post">
+        <legend>Get in contact!</legend>
+
+        <div id="inputInfo">
+            <label for="fName">First name</label>
+            <input id="fName" name="firstName" type="text" placeholder="First name" required/>
+            <!-- there are no specifications if name and id attributes should be different, so for simplication, I kept them as the same -->
+            <label for="lName">Last name</label>
+            <input id="lName" name="lastName" type="text" placeholder="Last name" required>
+
+            <label for="street">Street Address</label>
+            <input id="street" name="street" type="text">
+            <!-- , , poscode, and phone -->
+            <label for="city">City</label>
+            <input id="city" name="city" type="text"/>
+
+            <label for="province">Province</label>
+            <input id="province" name="province" type="text"/>
+
+            <label for="poscode">Postal code</label>
+            <input id="poscode" name="postalCode" type="text" pattern="^\d{5}(-\d{4})?$"/>
+
+            <label for="phone">Phone number</label>
+            <input id="phone" name="phoneNumber" type="tel" placeholder="(nnn) nnn-nnnn" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}">
+            <!-- Pattern source: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/tel 
+             The one on the book wasn't working, so I used this instead-->
+        </div>
+
+        <div id="selectInfo">
+            <label for="selectList">Please, select your occupation:</label>
+            <select id="selectList">
+                <!-- Parent, Dancers, Performer -->
+                <option value="oc1">Student</option>
+                <option value="oc2">Parent</option>
+                <option value="oc3">Dancer</option>
+                <option value="oc4">Performer</option>
+                <option value="oc5">Writer</option>
+                <option value="oc6">Seller</option>
+                <option value="oc7">Other</option>
+            </select>
+        </div>
+
+        <div id="check">
+            <label for="contact">**Contact me please:</label>
+            <input id="contact" name="contact" type="checkbox">
+        </div>
+
+        <div id="additionalInfo">
+            <label for="addComments">Additional information/Comments:</label>
+            <textarea id="addComments"></textarea>
+        </div>
+
+        <div id="formButtons">
+            <input id="submit" type="submit" value="Submit form">
+            <input id="reset" type="reset" value="Reset form">
+        </div>
+    </form>
+</body>
+
+</html>
