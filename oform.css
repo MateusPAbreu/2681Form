@@ -16,15 +16,23 @@
 /*  #selectList:focus, #contact:focus,  */
 input:focus:valid, #submit:hover, #reset:hover{
     background-color: rgb(179, 255, 179);
+     background-image: url(images/accept.webp);
+    background-size: 20px;
+    background-repeat: no-repeat;
+    background-position: right;
 } 
 
-input#phone:focus:invalid{
+input#phone:focus:invalid, input#poscode:focus:invalid{
     background-color: rgb(255,0,0);
+    background-image: url(images/incorrect.png);
+    background-size: 20px;
+    background-repeat: no-repeat;
+    background-position: right;
 } 
 
-input#poscode:focus:invalid{
+/* input#poscode:focus:invalid{
     background-color: rgb(255,0,0);
-} 
+}  */
 /* Background command was not working so I could not make use of images on the invalid data */
 
 #selectInfo{
